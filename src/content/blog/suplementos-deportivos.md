@@ -105,5 +105,5 @@ Si quieres saber qué necesitas realmente para rendir más y recuperarte mejor, 
 ## Artículos relacionados
 
 - [Qué comer antes y después de entrenar: guía de nutrición deportiva](/blog/nutricion-deportiva-que-comer)
-- [Alimentación para runners: cómo mejorar tu rendimiento en Leganés](/blog/alimentacion-runners-leganes)
+- [Alimentación para runners: cómo mejorar tu rendimiento en Alcalá de Henares](/blog/alimentacion-runners-leganes)
 - [Meal prep semanal: organiza tus comidas y mejora tu alimentación](/blog/meal-prep-semanal)

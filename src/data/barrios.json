@@ -1,100 +1,100 @@
 [
   {
-    "id": "leganes-centro",
-    "slug": "nutricionista-leganes-centro",
-    "name": "Leganés Centro",
-    "description": "Nutricionista en el centro de Leganés, cerca de la Plaza de España, el Ayuntamiento, el Teatro José Monleón y la Iglesia de San Salvador.",
+    "id": "centro-historico",
+    "slug": "nutricionista-centro-historico-alcala",
+    "name": "Centro Histórico",
+    "description": "Nutricionista en el Centro Histórico de Alcalá de Henares, junto a la Plaza de Cervantes, la Universidad y la Catedral Magistral.",
     "landmarks": [
-      "Plaza de España",
-      "Ayuntamiento de Leganés",
-      "Teatro José Monleón",
-      "Iglesia de San Salvador"
+      "Plaza de Cervantes",
+      "Universidad de Alcalá",
+      "Catedral Magistral",
+      "Calle Mayor"
     ],
-    "metaTitle": "Nutricionista en Leganés Centro — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en Leganés Centro, junto al Ayuntamiento y Plaza de España. Consulta presencial y online. Reserva tu cita."
+    "metaTitle": "Nutricionista en Centro Histórico Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en el Centro Histórico de Alcalá de Henares, junto a la Plaza de Cervantes. Consulta presencial y online. Reserva tu cita."
   },
   {
-    "id": "zarzaquemada",
-    "slug": "nutricionista-zarzaquemada-leganes",
-    "name": "Zarzaquemada",
-    "description": "Nutricionista en Zarzaquemada, uno de los barrios más poblados de Leganés con excelente acceso al Metro y cercanías.",
+    "id": "la-garena",
+    "slug": "nutricionista-la-garena-alcala",
+    "name": "La Garena",
+    "description": "Nutricionista en La Garena, uno de los barrios más modernos de Alcalá de Henares con el centro comercial La Dehesa y excelentes conexiones.",
     "landmarks": [
-      "Estación de Cercanías Zarzaquemada",
-      "Centro Comercial Parquesur (cercano)",
-      "Polideportivo Europa",
-      "Parque de la Hispanidad"
+      "Centro Comercial La Dehesa",
+      "Parque de La Garena",
+      "Estación de Cercanías La Garena",
+      "Polideportivo La Garena"
     ],
-    "metaTitle": "Nutricionista en Zarzaquemada Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en Zarzaquemada (Leganés), junto a Cercanías y Parquesur. Primera consulta 50€. Reserva cita."
+    "metaTitle": "Nutricionista en La Garena Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en La Garena (Alcalá de Henares), junto al C.C. La Dehesa. Primera consulta 50€. Reserva cita."
   },
   {
-    "id": "la-fortuna",
-    "slug": "nutricionista-la-fortuna-leganes",
-    "name": "La Fortuna",
-    "description": "Nutricionista en La Fortuna, barrio con acceso directo al Metro Línea 11 y ambiente dinámico y multicultural.",
+    "id": "espartales",
+    "slug": "nutricionista-espartales-alcala",
+    "name": "Espartales",
+    "description": "Nutricionista en Espartales, zona residencial de Alcalá de Henares con acceso al campus universitario y zonas verdes.",
     "landmarks": [
-      "Metro La Fortuna (L11)",
-      "Centro Cultural La Fortuna",
-      "Parque de La Fortuna",
-      "CEIP La Fortuna"
+      "Campus Universitario de Alcalá",
+      "Parque de Espartales",
+      "Centro de Salud Espartales",
+      "Zona residencial nueva"
     ],
-    "metaTitle": "Nutricionista en La Fortuna Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en La Fortuna (Leganés), junto al Metro L11. Consulta presencial y online. Reserva tu cita."
+    "metaTitle": "Nutricionista en Espartales Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en Espartales (Alcalá de Henares), junto al campus universitario. Consulta presencial y online. Reserva tu cita."
   },
   {
-    "id": "san-nicasio",
-    "slug": "nutricionista-san-nicasio-leganes",
-    "name": "San Nicasio",
-    "description": "Nutricionista en San Nicasio, barrio emblemático de Leganés con zonas verdes, colegios y el conocido Parque de San Nicasio.",
+    "id": "reyes-catolicos",
+    "slug": "nutricionista-reyes-catolicos-alcala",
+    "name": "Reyes Católicos",
+    "description": "Nutricionista en Reyes Católicos, barrio consolidado de Alcalá de Henares con buenas conexiones de transporte y servicios.",
     "landmarks": [
-      "Parque de San Nicasio",
-      "Centro Cultural San Nicasio",
-      "Instalaciones deportivas municipales",
+      "Avenida de los Reyes Católicos",
+      "Parque O'Donnell",
+      "Centro Cívico",
+      "Mercado de abastos"
+    ],
+    "metaTitle": "Nutricionista en Reyes Católicos Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en Reyes Católicos (Alcalá de Henares). Consulta presencial y online. Primera consulta 50€. Reserva."
+  },
+  {
+    "id": "chorrillo",
+    "slug": "nutricionista-chorrillo-alcala",
+    "name": "Chorrillo",
+    "description": "Nutricionista en el Chorrillo, barrio tradicional de Alcalá de Henares con ambiente residencial y buena conexión al centro.",
+    "landmarks": [
+      "Parque del Chorrillo",
+      "Centro Cultural Gilitos",
+      "Zona deportiva municipal",
       "Colegios e institutos del barrio"
     ],
-    "metaTitle": "Nutricionista en San Nicasio Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en San Nicasio (Leganés). Consulta presencial y online. Primera consulta 50€. Reserva."
+    "metaTitle": "Nutricionista en Chorrillo Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en el Chorrillo (Alcalá de Henares). Consulta presencial y online. Primera consulta 50€. Reserva."
   },
   {
-    "id": "el-carrascal",
-    "slug": "nutricionista-el-carrascal-leganes",
-    "name": "El Carrascal",
-    "description": "Nutricionista en El Carrascal, zona residencial moderna de Leganés con viviendas nuevas, parques y acceso rápido a la M-45.",
+    "id": "nueva-alcala",
+    "slug": "nutricionista-nueva-alcala",
+    "name": "Nueva Alcalá",
+    "description": "Nutricionista en Nueva Alcalá, zona residencial moderna con viviendas nuevas, parques y excelente acceso a la A-2.",
     "landmarks": [
       "Zona residencial de nueva construcción",
       "Parques y zonas ajardinadas",
-      "Acceso rápido a M-45 y M-406",
+      "Acceso rápido a A-2",
       "Centros educativos del barrio"
     ],
-    "metaTitle": "Nutricionista en El Carrascal Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en El Carrascal (Leganés), zona residencial moderna. Consulta presencial y online. Reserva tu cita."
+    "metaTitle": "Nutricionista en Nueva Alcalá — nutricionista.io",
+    "metaDescription": "Nutricionista en Nueva Alcalá (Alcalá de Henares), zona residencial moderna. Consulta presencial y online. Reserva tu cita."
   },
   {
-    "id": "arroyo-culebro",
-    "slug": "nutricionista-arroyo-culebro-leganes",
-    "name": "Arroyo Culebro",
-    "description": "Nutricionista en Arroyo Culebro, zona de Leganés cercana al parque lineal del Arroyo Culebro, ideal para familias y deportistas.",
+    "id": "el-val",
+    "slug": "nutricionista-el-val-alcala",
+    "name": "El Val",
+    "description": "Nutricionista en El Val, barrio céntrico de Alcalá de Henares con acceso directo al centro y al Hospital Príncipe de Asturias.",
     "landmarks": [
-      "Parque Lineal del Arroyo Culebro",
-      "Polideportivo Municipal",
-      "Zonas verdes y senderos",
-      "Acceso a M-45"
+      "Hospital Príncipe de Asturias",
+      "Parque del Val",
+      "Centro de Salud El Val",
+      "Estación de Cercanías Alcalá"
     ],
-    "metaTitle": "Nutricionista en Arroyo Culebro Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en Arroyo Culebro (Leganés), cerca del parque lineal. Consulta presencial y online. Primera consulta 50€."
-  },
-  {
-    "id": "vereda-de-los-estudiantes",
-    "slug": "nutricionista-vereda-estudiantes-leganes",
-    "name": "Vereda de los Estudiantes",
-    "description": "Nutricionista en Vereda de los Estudiantes, zona universitaria de Leganés con el campus de la Universidad Carlos III.",
-    "landmarks": [
-      "Universidad Carlos III de Madrid",
-      "Estación de Cercanías Leganés Central",
-      "Zona de residencias universitarias",
-      "Parques y zonas deportivas"
-    ],
-    "metaTitle": "Nutricionista en Vereda de los Estudiantes Leganés — nutricionistaenleganes.com",
-    "metaDescription": "Nutricionista en Vereda de los Estudiantes (Leganés), junto a la UC3M. Consulta presencial. Reserva cita."
+    "metaTitle": "Nutricionista en El Val Alcalá de Henares — nutricionista.io",
+    "metaDescription": "Nutricionista en El Val (Alcalá de Henares), cerca del Hospital Príncipe de Asturias. Consulta presencial. Reserva cita."
   }
 ]
